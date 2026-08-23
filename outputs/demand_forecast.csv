@@ -1,0 +1,21 @@
+product_name,forecast_7d,forecast_30d,mae,rmse,status
+Shirt Premium,1,4,0.51,0.88,forecasted
+Smartwatch Premium,3,8,1.0,1.34,forecasted
+Smartphone Premium,1,6,0.52,0.88,forecasted
+Headphones Basic,2,3,0.48,0.97,forecasted
+Jacket Plus,2,7,0.94,1.17,forecasted
+Shirt Pro,1,9,0.56,0.83,forecasted
+Jeans Premium,1,3,0.75,1.07,forecasted
+Laptop Premium,0,4,0.39,0.72,forecasted
+Smartphone Basic,0,0,0.47,0.81,forecasted
+Smartphone Pro,1,4,0.68,1.0,forecasted
+Jacket Basic,3,7,0.42,0.75,forecasted
+Smartphone Plus,1,7,0.57,0.97,forecasted
+Laptop Plus,1,7,1.21,1.35,forecasted
+Laptop Basic,2,12,0.96,1.56,forecasted
+Shirt Basic,2,4,0.37,0.61,forecasted
+Jeans Plus,3,8,0.39,0.8,forecasted
+Shoes Pro,0,3,0.22,0.5,forecasted
+Laptop Pro,0,3,0.55,0.73,forecasted
+Headphones Premium,1,3,0.47,0.68,forecasted
+Shoes Premium,0,3,0.39,0.66,forecasted

@@ -1,0 +1,117 @@
+product_name,category,current_stock,avg_daily_demand,std_daily_demand,forecast_7d,forecast_30d,safety_stock,reorder_point,status,recommended_qty
+Laptop Basic,Electronics,7,0.2,1.64,2,12,8,10,Critical,13
+Beverages Basic,Grocery,4,0.2,2.13,2,6,10,12,Critical,12
+Shirt Pro,Fashion,5,0.2,1.54,1,9,7,9,Critical,11
+Jacket Basic,Fashion,3,0.2,1.57,3,7,7,9,Critical,11
+Decor Pro,Home & Kitchen,4,0.2,1.86,2,6,9,11,Critical,11
+General Pro,Unknown,3,0.2,1.78,2,6,8,10,Critical,11
+Organic Pro,Grocery,3,0.2,1.81,2,6,8,10,Critical,11
+Skincare Plus,Beauty,3,0.2,1.39,2,6,7,9,Critical,10
+Self Help Plus,Books,4,0.2,1.61,2,6,8,10,Critical,10
+Haircare Premium,Beauty,3,0.2,1.5,2,6,7,9,Critical,10
+Decor Plus,Home & Kitchen,3,0.2,1.49,2,6,7,9,Critical,10
+Jacket Plus,Fashion,6,0.2,1.72,2,7,8,10,Critical,9
+Jeans Plus,Fashion,6,0.2,1.44,3,8,7,9,Critical,9
+Cookware Plus,Home & Kitchen,5,0.2,1.75,2,6,8,10,Critical,9
+Haircare Plus,Beauty,5,0.2,1.64,2,6,8,10,Critical,9
+Cricket Pro,Sports,3,0.2,1.22,2,6,6,8,Critical,9
+Fiction Pro,Books,4,0.2,1.58,2,6,7,9,Critical,9
+Outdoor Plus,Sports,3,0.2,1.31,2,6,6,8,Critical,9
+Beverages Premium,Grocery,5,0.2,1.67,2,6,8,10,Critical,9
+Football Plus,Sports,4,0.2,1.47,2,6,7,9,Critical,9
+Jeans Pro,Fashion,5,0.2,1.59,2,6,7,9,Critical,8
+General Plus,Unknown,8,0.2,2.09,2,6,10,12,Critical,8
+Self Help Basic,Books,5,0.2,1.53,2,6,7,9,Critical,8
+Appliances Basic,Home & Kitchen,4,0.2,1.17,2,6,6,8,Critical,8
+Academic Pro,Books,2,0.2,0.75,2,6,4,6,Critical,8
+Organic Plus,Grocery,5,0.2,1.6,2,6,7,9,Critical,8
+Jeans Premium,Fashion,4,0.2,1.79,1,3,8,10,Critical,7
+Shirt Plus,Fashion,5,0.2,1.29,2,6,6,8,Critical,7
+Decor Premium,Home & Kitchen,5,0.2,1.35,2,6,6,8,Critical,7
+Cricket Premium,Sports,6,0.2,1.39,2,6,7,9,Critical,7
+Football Basic,Sports,5,0.2,1.22,2,6,6,8,Critical,7
+Staples Pro,Grocery,7,0.2,1.81,2,6,8,10,Critical,7
+Shirt Basic,Fashion,6,0.2,1.63,2,4,8,10,Critical,6
+Smartwatch Basic,Electronics,6,0.2,1.31,2,6,6,8,Low Stock,6
+Outdoor Basic,Sports,8,0.2,1.66,2,6,8,10,Low Stock,6
+Organic Basic,Grocery,8,0.2,1.76,2,6,8,10,Low Stock,6
+Smartwatch Pro,Electronics,10,0.2,1.87,2,6,9,11,Low Stock,5
+Jeans Basic,Fashion,9,0.2,1.68,2,6,8,10,Low Stock,5
+Furniture Premium,Home & Kitchen,8,0.2,1.56,2,6,7,9,Low Stock,5
+Fiction Basic,Books,10,0.2,1.94,2,6,9,11,Low Stock,5
+Outdoor Premium,Sports,6,0.2,1.01,2,6,5,7,Low Stock,5
+Academic Basic,Books,9,0.2,1.62,2,6,8,10,Low Stock,5
+Skincare Pro,Beauty,9,0.2,1.78,2,6,8,10,Low Stock,5
+Fragrance Pro,Beauty,6,0.2,1.01,2,6,5,7,Low Stock,5
+Outdoor Pro,Sports,10,0.2,1.96,2,6,9,11,Low Stock,5
+Haircare Basic,Beauty,7,0.2,1.22,2,6,6,8,Low Stock,5
+Shoes Pro,Fashion,8,0.2,1.48,1,3,7,9,Low Stock,2
+Shoes Premium,Fashion,8,0.2,1.41,1,3,7,9,Low Stock,2
+Shirt Premium,Fashion,10,0.2,1.63,1,4,8,10,Healthy,0
+Smartwatch Premium,Electronics,20,0.2,1.59,3,8,7,9,Healthy,0
+Smartphone Premium,Electronics,18,0.2,1.79,1,6,8,10,Healthy,0
+Headphones Basic,Electronics,15,0.2,1.71,2,3,8,10,Healthy,0
+Laptop Premium,Electronics,19,0.2,1.5,1,4,7,9,Healthy,0
+Smartphone Basic,Electronics,15,0.2,1.7,1,1,8,10,Healthy,0
+Smartphone Pro,Electronics,16,0.2,1.6,1,4,7,9,Healthy,0
+Smartphone Plus,Electronics,23,0.2,1.66,1,7,8,10,Healthy,0
+Laptop Plus,Electronics,20,0.2,1.63,1,7,8,10,Healthy,0
+Laptop Pro,Electronics,12,0.2,1.54,1,3,7,9,Healthy,0
+Headphones Premium,Electronics,12,0.2,1.76,1,3,8,10,Healthy,0
+Cookware Basic,Home & Kitchen,14,0.2,1.38,2,6,7,9,Healthy,0
+Jacket Pro,Fashion,9,0.2,1.41,2,6,7,9,Healthy,0
+Cookware Pro,Home & Kitchen,12,0.2,1.8,2,6,8,10,Healthy,0
+Smartwatch Plus,Electronics,17,0.2,1.45,2,6,7,9,Healthy,0
+General Basic,Unknown,11,0.2,1.36,2,6,6,8,Healthy,0
+Appliances Premium,Home & Kitchen,13,0.2,1.46,2,6,7,9,Healthy,0
+Jacket Premium,Fashion,12,0.2,1.28,2,6,6,8,Healthy,0
+Furniture Pro,Home & Kitchen,20,0.2,1.59,2,6,7,9,Healthy,0
+Haircare Pro,Beauty,20,0.2,1.52,2,6,7,9,Healthy,0
+Appliances Pro,Home & Kitchen,15,0.2,1.3,2,6,6,8,Healthy,0
+Shoes Plus,Fashion,13,0.2,1.33,2,6,6,8,Healthy,0
+Headphones Plus,Electronics,9,0.2,1.25,2,6,6,8,Healthy,0
+Appliances Plus,Home & Kitchen,10,0.2,1.27,2,6,6,8,Healthy,0
+Cookware Premium,Home & Kitchen,17,0.2,1.28,2,6,6,8,Healthy,0
+Furniture Plus,Home & Kitchen,18,0.2,1.96,2,6,9,11,Healthy,0
+Staples Plus,Grocery,11,0.2,1.26,2,6,6,8,Healthy,0
+Fitness Plus,Sports,15,0.2,2.01,2,6,9,11,Healthy,0
+Technology Premium,Books,23,0.2,1.72,2,6,8,10,Healthy,0
+Fitness Basic,Sports,15,0.2,1.32,2,6,6,8,Healthy,0
+Headphones Pro,Electronics,18,0.2,1.34,2,6,6,8,Healthy,0
+Shoes Basic,Fashion,17,0.2,1.17,2,6,6,8,Healthy,0
+Skincare Premium,Beauty,14,0.2,1.59,2,6,7,9,Healthy,0
+Academic Premium,Books,17,0.2,1.35,2,6,6,8,Healthy,0
+Furniture Basic,Home & Kitchen,11,0.2,1.63,2,6,8,10,Healthy,0
+General Premium,Unknown,16,0.2,1.26,2,6,6,8,Healthy,0
+Fragrance Basic,Beauty,11,0.2,1.84,2,6,9,11,Healthy,0
+Decor Basic,Home & Kitchen,14,0.2,1.64,2,6,8,10,Healthy,0
+Snacks Plus,Grocery,21,0.2,1.94,2,6,9,11,Healthy,0
+Football Pro,Sports,18,0.2,1.15,2,6,6,8,Healthy,0
+Cricket Basic,Sports,21,0.2,2.02,2,6,9,11,Healthy,0
+Beverages Pro,Grocery,18,0.2,1.41,2,6,7,9,Healthy,0
+Fitness Pro,Sports,14,0.2,1.15,2,6,6,8,Healthy,0
+Cricket Plus,Sports,12,0.2,1.1,2,6,5,7,Healthy,0
+Makeup Premium,Beauty,13,0.2,1.13,2,6,5,7,Healthy,0
+Makeup Basic,Beauty,9,0.2,1.53,2,6,7,9,Healthy,0
+Fiction Premium,Books,21,0.2,1.7,2,6,8,10,Healthy,0
+Makeup Plus,Beauty,14,0.2,1.58,2,6,7,9,Healthy,0
+Technology Pro,Books,14,0.2,1.28,2,6,6,8,Healthy,0
+Fitness Premium,Sports,14,0.2,1.49,2,6,7,9,Healthy,0
+Staples Basic,Grocery,21,0.2,1.65,2,6,8,10,Healthy,0
+Technology Plus,Books,11,0.2,1.52,2,6,7,9,Healthy,0
+Makeup Pro,Beauty,14,0.2,1.2,2,6,6,8,Healthy,0
+Fragrance Premium,Beauty,17,0.2,1.59,2,6,7,9,Healthy,0
+Fiction Plus,Books,8,0.2,0.85,2,6,4,6,Healthy,0
+Snacks Basic,Grocery,17,0.2,1.57,2,6,7,9,Healthy,0
+Skincare Basic,Beauty,13,0.2,1.73,2,6,8,10,Healthy,0
+Football Premium,Sports,15,0.2,2.05,2,6,9,11,Healthy,0
+Snacks Premium,Grocery,8,0.2,1.11,2,6,5,7,Healthy,0
+Self Help Pro,Books,13,0.2,1.27,2,6,6,8,Healthy,0
+Fragrance Plus,Beauty,12,0.2,1.43,2,6,7,9,Healthy,0
+Academic Plus,Books,17,0.2,1.36,2,6,6,8,Healthy,0
+Beverages Plus,Grocery,9,0.2,1.35,2,6,6,8,Healthy,0
+Staples Premium,Grocery,18,0.2,1.62,2,6,8,10,Healthy,0
+Technology Basic,Books,22,0.2,1.73,2,6,8,10,Healthy,0
+Self Help Premium,Books,17,0.2,1.53,2,6,7,9,Healthy,0
+Organic Premium,Grocery,8,0.2,0.51,2,6,3,5,Healthy,0
+Snacks Pro,Grocery,10,0.2,0.5,2,6,3,5,Healthy,0

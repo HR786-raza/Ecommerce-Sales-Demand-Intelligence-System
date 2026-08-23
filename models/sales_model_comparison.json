@@ -1,0 +1,40 @@
+{
+  "best_model": "LinearRegression",
+  "best_metrics": {
+    "MAE": 6277.2,
+    "RMSE": 8339.9,
+    "R2": -0.104
+  },
+  "comparison": [
+    {
+      "model": "Baseline (7D Mean)",
+      "mae": 6246.13,
+      "rmse": 7977.76,
+      "r2": -0.01
+    },
+    {
+      "model": "LinearRegression",
+      "mae": 6277.2,
+      "rmse": 8339.9,
+      "r2": -0.104
+    },
+    {
+      "model": "RandomForest",
+      "mae": 6692.79,
+      "rmse": 8526.52,
+      "r2": -0.154
+    },
+    {
+      "model": "GradientBoosting",
+      "mae": 6762.39,
+      "rmse": 8628.44,
+      "r2": -0.182
+    },
+    {
+      "model": "XGBoost",
+      "mae": 6951.11,
+      "rmse": 9115.11,
+      "r2": -0.319
+    }
+  ]
+}
